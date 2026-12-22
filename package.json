@@ -1,0 +1,37 @@
+{
+  "name": "abliteration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "mock": "node scripts/mock-llm.mjs",
+    "check": "node --env-file=.env.local scripts/check.mjs"
+  },
+  "dependencies": {
+    "@nosana/kit": "^3.2.4",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "rpc-websockets": {
+      "uuid": "^11.1.0"
+    }
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "license": "MIT"
+}
